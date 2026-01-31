@@ -1,0 +1,4 @@
+class Settings:
+    TOKEN = '8255702707:AAFsxWZx_c957T3bWGFqUk6vij6QzICNMlc'
+    ADMIN = 5319216756 # Тимур
+    TETEREV = 1953572824
